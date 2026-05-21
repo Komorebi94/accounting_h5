@@ -1,0 +1,97 @@
+.wrap {
+    overflow-x: auto;
+    background: var(--color-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.table {
+    width: 100%;
+    min-width: 320px;
+    font-size: 13px;
+}
+
+.thead {
+    display: flex;
+    background: var(--color-bg);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.th,
+.td {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 6px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.colIndex {
+    flex: 1.1;
+}
+
+.colName {
+    flex: 1;
+}
+
+.roundGroup {
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.roundGroup:last-child {
+    border-bottom: none;
+}
+
+.cellIndex {
+    flex: 1.1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 6px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--color-text-secondary);
+    white-space: pre-line;
+    text-align: center;
+    border-right: 1px solid var(--color-border);
+}
+
+.roundRows {
+    flex: 4;
+    min-width: 0;
+}
+
+.dataRow {
+    display: flex;
+    align-items: center;
+}
+
+.dataRow:not(:last-child) {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.nameBanker {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.positive {
+    color: var(--color-win);
+    font-weight: 700;
+}
+
+.negative {
+    color: var(--color-lose);
+    font-weight: 700;
+}
+
+.empty {
+    padding: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--color-text-secondary);
+}

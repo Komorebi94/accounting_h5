@@ -1,0 +1,101 @@
+.summaryGrid {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.statCard {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--color-card);
+    border-radius: var(--radius-lg);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+}
+
+.rank {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--color-bg);
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.rankTop {
+    background: linear-gradient(135deg, #ffd700, #ffb800);
+    color: #fff;
+}
+
+.statInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.statName {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+.statMeta {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+}
+
+.statTotal {
+    font-size: 20px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.sectionHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 24px 0 12px;
+}
+
+.sectionTitle {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.recordCount {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}
+
+.clearZone {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px dashed var(--color-border);
+}
+
+.floatClear {
+    position: fixed;
+    right: 16px;
+    bottom: calc(var(--tab-bar-total-height) + 16px);
+    padding: 10px 18px;
+    border-radius: var(--radius-full);
+    font-size: 14px;
+    font-weight: 600;
+    background: rgba(255, 59, 48, 0.92);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(255, 59, 48, 0.35);
+    z-index: 15;
+}
+
+@media (min-width: 768px) {
+    .floatClear {
+        bottom: calc(16px + var(--safe-bottom));
+    }
+}
