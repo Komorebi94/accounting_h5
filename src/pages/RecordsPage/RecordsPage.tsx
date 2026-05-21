@@ -164,9 +164,11 @@ export function RecordsPage() {
 
     return (
         <div className={styles.page}>
-            <div className={`${styles.sessionBadge} ${locked ? styles.sessionBadgeLocked : ''}`}>
-                {locked ? '✓ 本局已结算 · 可解锁继续编辑' : `进行中 · ${people.length} 人`}
-            </div>
+            {locked && (
+                <div className={`${styles.sessionBadge} ${styles.sessionBadgeLocked}`}>
+                    ✓ 本局已结算 · 可解锁继续编辑
+                </div>
+            )}
 
             {showPicker && (
                 <div className={styles.pickCard}>
